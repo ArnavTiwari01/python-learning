@@ -1,13 +1,13 @@
 # tuples are used to store multiple values and items in single varaible 
 
 # creating a tuple
-mytuple = ["apple", "cherry", "mango"]
+mytuple = ("apple", "cherry", "mango")
 print(mytuple)
 
 # tuple items are ordered, unchangeable and can allow duplicate values 
 
 # measing the lenght of the tuple
-mytuple1 = ["apple", "mango"]
+mytuple1 = ("apple", "mango")
 print(len(mytuple1))
 
 # creating a tuple with one item 
